@@ -21,6 +21,15 @@
 
 # Flag List
 ## Mail Flags
+
+以參數_flag_傳入
+* Direction flags such as: INBOUND, OUTBOUND, LOCAL, RELAY
+* Mail flags such as: ~~SPAM~~, ~~HAM~~
+, BCC, VRFY, SECURE,INBOX,OUTBOX, MARK
+* Reported flags such as: REPORT_SOLVED, REPORTED, CANT_REPORT, REPORT_OVERDUE, REPORT_USER_SETTING
+* Audit flags such as: HANDLING, PENDING, REJECTED, DROPPED, RELEASED
+* Crypto flags such as: SENC, HENC, CENC (依序代表SMIME, HTTPS和user-defined)
+
 ## Protocol Flags
 # Mail ID Format
 # Error Handling
